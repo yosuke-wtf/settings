@@ -1,0 +1,66 @@
+@font-face {
+    font-family: "Pinksoda";
+    src: url("Pinksoda.otf");
+}
+
+@font-face {
+    font-family: "RioGrande";
+    src: url("RioGrande.ttf");
+}
+
+@font-face {
+    font-family: 'Cruyff Sans';
+    src: url('CruyffSans-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Ar_Bold';
+    src: url('Arame-Bold.ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Ar_Regular';
+    src: url('Arame.ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gr_Black';
+    src: url('Gilroy-Black.ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gr_Bold';
+    src: url('Gilroy-Bold.ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gr_Regular';
+    src: url('Gilroy-Regular.ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gr_Medium';
+    src: url('Gilroy-Medium.ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
